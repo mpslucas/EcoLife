@@ -1,0 +1,72 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    background-color: #F5F1E8;
+}
+
+.tudo{
+    width: 400px;
+    height: 520px;
+    border-radius: 30px;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #5E8B3D;
+    flex-direction: column;
+}
+
+.titulo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    color: white;
+}
+
+.cadastro form{
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+}
+
+.cadastro input{
+    width: 200%;
+    height: 30px;
+    border: none;
+    border-radius: 12px;
+    transition: 0.4s;
+}
+
+.cadastro input:hover{
+    transform: scale(1.1);
+}
+
+.cadastro button{
+    border-radius: 12px;
+    width: 100px;
+    height: 30px;
+    background-color: #6B4F3A;
+    border: none;
+    transition: 0.4s;
+}
+
+.cadastro button:hover{
+    background-color: #A7C957;
+    transform: scale(1.2);
+}
+
+.cadastro a{
+    text-decoration: none;
+    color: white;
+}

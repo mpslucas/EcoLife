@@ -1,0 +1,235 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F5F1E8;
+    color: #333;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 30px;
+    /* gap: 200px; */
+}
+
+header {
+    /* background-color: #5E8B3D; */
+    background-color: #c6e4b1;
+    padding: 20px 5%;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+.cabecario {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.cabecario a {
+    text-decoration: none;
+    color: white;
+}
+
+.cabecario img {
+    width: 180px;
+}
+
+.cabecario input {
+    width: 300px;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+}
+
+.botoes {
+    display: flex;
+    gap: 15px;
+}
+
+.botoes button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: #6B4F3A;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 15px;
+}
+
+.botoes button:hover {
+    background-color: #A7C957;
+    transform: scale(1.05);
+}
+
+.apresentacao {
+    width: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    background-image: url(imagens/floresta.jpg);
+    color: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.apresentacao h1 {
+    text-align: center;
+    color: #81ff27;
+    margin-bottom: 20px;
+    font-size: 40px;
+}
+
+.apresentacao p {
+    max-width: 600px;
+    font-size: 18px;
+}
+
+.depoimentos {
+    padding: 50px 10%;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+
+.card {
+    width: 320px;
+    background-color: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card details {
+    width: 100%;
+}
+
+.card summary {
+    list-style: none;
+    cursor: pointer;
+    font-size: 20px;
+    color: #5E8B3D;
+}
+
+details p {
+    font-size: 16px;
+    text-align: justify;
+}
+
+footer {
+    background-color: #6B4F3A;
+    padding: 40px;
+}
+
+.rodape {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: row;
+    gap: 30px;
+    text-align: center;
+    color: white;
+    font-size: 18px;
+}
+
+.rodape img {
+    max-width: 20px;
+}
+
+.rodape button {
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+    gap: 10px;
+    transition: 0.3s;
+}
+
+.rodape button:hover {
+    transform: scale(1.5)
+}
+
+ul {
+    list-style: none;
+}
+
+@media(max-width:768px) {
+
+    .cabecario {
+        flex-direction: column;
+    }
+
+    .cabecario input {
+        width: 100%;
+    }
+
+    .apresentacao {
+        text-align: center;
+    }
+
+    .apresentacao img {
+        width: 280px;
+    }
+
+    .apresentacao h1 {
+        font-size: 32px;
+    }
+
+    .rodape {
+        font-size: 15px;
+    }
+}
+
+@media(max-width:320px) {
+
+    .botoes {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .botoes button {
+        width: 100%;
+    }
+
+    .card1,
+    .card2,
+    .card3,
+    .card4,
+    .card5 {
+        width: 100%;
+    }
+
+    .apresentacao img {
+        width: 100%;
+    }
+
+    .apresentacao h1 {
+        font-size: 26px;
+    }
+
+    .apresentacao p {
+        font-size: 15px;
+    }
+
+    .rodape {
+        font-size: 10px;
+    }
+}
